@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.tcss": "css",
+        "*.css": "css",
+        "stdio.h": "c"
+    }
+}
